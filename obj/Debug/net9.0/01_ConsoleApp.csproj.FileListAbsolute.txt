@@ -1,0 +1,14 @@
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/bin/Debug/net9.0/01_ConsoleApp
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/bin/Debug/net9.0/01_ConsoleApp.deps.json
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/bin/Debug/net9.0/01_ConsoleApp.runtimeconfig.json
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/bin/Debug/net9.0/01_ConsoleApp.dll
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/bin/Debug/net9.0/01_ConsoleApp.pdb
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.AssemblyInfoInputs.cache
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.AssemblyInfo.cs
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.csproj.CoreCompileInputs.cache
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.dll
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/refint/01_ConsoleApp.dll
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.pdb
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/01_ConsoleApp.genruntimeconfig.cache
+/Volumes/KnightData/_Egitimler/BTK/CSharp_Programlama/01_ConsoleApp/obj/Debug/net9.0/ref/01_ConsoleApp.dll
